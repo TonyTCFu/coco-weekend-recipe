@@ -1,4 +1,5 @@
-// Coco Mademoiselle copycat recipe entry: writes the recipe text to entry.txt.
+// Coco Mademoiselle copycat recipe entry: writes the recipe text to entry.txt
+// (in $MAKEFUN_OUTPUT_DIR when set, otherwise ./output beside this file).
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
